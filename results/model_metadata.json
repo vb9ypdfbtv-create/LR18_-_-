@@ -1,0 +1,83 @@
+{
+    "model": "Logistic Regression",
+    "target": "UnitPrice",
+    "features": [
+        "Quantity",
+        "StockCode",
+        "Country_Australia",
+        "Country_Austria",
+        "Country_Bahrain",
+        "Country_Belgium",
+        "Country_Brazil",
+        "Country_Canada",
+        "Country_Channel Islands",
+        "Country_Cyprus",
+        "Country_Czech Republic",
+        "Country_Denmark",
+        "Country_EIRE",
+        "Country_European Community",
+        "Country_Finland",
+        "Country_France",
+        "Country_Germany",
+        "Country_Greece",
+        "Country_Hong Kong",
+        "Country_Iceland",
+        "Country_Israel",
+        "Country_Italy",
+        "Country_Japan",
+        "Country_Lebanon",
+        "Country_Lithuania",
+        "Country_Malta",
+        "Country_Netherlands",
+        "Country_Norway",
+        "Country_Poland",
+        "Country_Portugal",
+        "Country_RSA",
+        "Country_Saudi Arabia",
+        "Country_Singapore",
+        "Country_Spain",
+        "Country_Sweden",
+        "Country_Switzerland",
+        "Country_USA",
+        "Country_United Arab Emirates",
+        "Country_United Kingdom",
+        "Country_Unspecified"
+    ],
+    "classes": [
+        "низкая",
+        "средняя",
+        "высокая"
+    ],
+    "price_edges": [
+        1.63,
+        3.29
+    ],
+    "random_state": 42,
+    "data": {
+        "source": "https://www.kaggle.com/datasets/tunguz/online-retail",
+        "license": "CC0: Public Domain (по данным Kaggle)",
+        "external_source": "https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci",
+        "external_license": "CC0: Public Domain (по карточке Kaggle)"
+    },
+    "split": {
+        "train": 321922,
+        "validation": 107310,
+        "test": 107299,
+        "external": 496391
+    },
+    "metrics": {
+        "validation_macro_f1": 0.8574451800079969,
+        "test": {
+            "Accuracy": 0.856419910716782,
+            "Precision": 0.8611249448543398,
+            "Recall": 0.8514522669092014,
+            "F1": 0.8544830018978503
+        },
+        "external": {
+            "Accuracy": 0.8240943127494254,
+            "Precision": 0.8308128970282728,
+            "Recall": 0.8249274636069099,
+            "F1": 0.823172323332118
+        }
+    }
+}
